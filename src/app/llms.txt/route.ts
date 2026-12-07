@@ -136,22 +136,6 @@ A Model Context Protocol server for finance teams that scrapes links and reports
 
 ---
 
-## Legal Digest
-Repository:
-- https://github.com/ayush9h/LegalDigest
-
-Tech Stack:
-- Python
-- NLTK
-- LLMs
-- Data Visualization
-- Streamlit
-
-Description:
-Legal document summarization and digest generation system using NLP and LLM pipelines.
-
----
-
 # Skills
 
 ## Backend

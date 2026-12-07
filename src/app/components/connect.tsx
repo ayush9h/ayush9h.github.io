@@ -8,31 +8,31 @@ import Link from "next/link";
 import { Icon } from "@iconify/react";
 import { ArrowUpRight } from "lucide-react";
 
-export default function Connect() {
-  // simple-icons draws with currentColor, so these follow the text in both themes
-  const links = [
-    {
-      name: "GitHub",
-      icon: "simple-icons:github",
-      url: "https://github.com/ayush9h",
-    },
-    {
-      name: "LinkedIn",
-      icon: "simple-icons:linkedin",
-      url: "https://www.linkedin.com/in/ayush-kumar-88b883239/",
-    },
-    {
-      name: "LeetCode",
-      icon: "simple-icons:leetcode",
-      url: "https://leetcode.com/u/ayukr_2002/",
-    },
-    {
-      name: "Codeforces",
-      icon: "simple-icons:codeforces",
-      url: "https://codeforces.com/profile/ayush2025/",
-    },
-  ];
+// simple-icons draws with currentColor, so these follow the text in both themes
+const links = [
+  {
+    name: "GitHub",
+    icon: "simple-icons:github",
+    url: "https://github.com/ayush9h",
+  },
+  {
+    name: "LinkedIn",
+    icon: "simple-icons:linkedin",
+    url: "https://www.linkedin.com/in/ayush-kumar-88b883239/",
+  },
+  {
+    name: "LeetCode",
+    icon: "simple-icons:leetcode",
+    url: "https://leetcode.com/u/ayukr_2002/",
+  },
+  {
+    name: "Codeforces",
+    icon: "simple-icons:codeforces",
+    url: "https://codeforces.com/profile/ayush2025/",
+  },
+];
 
+export default function Connect() {
   return (
     <>
       <SectionWrapper>

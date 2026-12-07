@@ -6,6 +6,7 @@ import { ThemeProvider } from "./providers/theme-provider";
 const funnel_display = Geist({ subsets: ["latin"], weight: "400" });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.ayuar.dev"),
   title: {
     default: "Ayush Kumar - Portfolio",
     template: "%s - Portfolio",
