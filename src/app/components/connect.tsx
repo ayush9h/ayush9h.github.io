@@ -40,9 +40,9 @@ export default function Connect() {
       </SectionWrapper>
 
       <SectionWrapper>
-        <h1 className="text-2xl md:text-8xl text-center uppercase text-stone-900 dark:text-stone-100 font-medium font-mont p-4 ">
+        <p className="text-2xl md:text-8xl text-center uppercase text-stone-900 dark:text-stone-100 font-medium font-mont p-4 ">
           Ayush Kumar
-        </h1>
+        </p>
       </SectionWrapper>
 
       <SectionWrapper>
@@ -70,9 +70,9 @@ export default function Connect() {
       </SectionWrapper>
 
       <SectionWrapper>
-        <h1 className="text-md text-center text-slate-400/65 dark:text-stone-500 font-mont p-4 ">
+        <p className="text-md text-center text-slate-400/65 dark:text-stone-500 font-mont p-4 ">
           Inspired by chanhdai.com & tailwindcss.com
-        </h1>
+        </p>
       </SectionWrapper>
 
       <SectionDivider />

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    rect { fill: #0c0a09; } path { fill: #fafaf9; }
+    @media (prefers-color-scheme: dark) { rect { fill: #fafaf9; } path { fill: #0c0a09; } }
+  </style>
+  <rect width="32" height="32" rx="7"/>
+  <!-- the hero's "+" mark -->
+  <path d="M14.5 8h3v6.5H24v3h-6.5V24h-3v-6.5H8v-3h6.5z"/>
+</svg>

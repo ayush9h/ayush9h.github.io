@@ -34,12 +34,12 @@ export function SectionHeader({
   className?: string;
 }) {
   return (
-    <h1
+    <h2
       className={`text-2xl text-stone-950 dark:text-stone-100 font-medium font-mont px-4 py-2 ${className}`}
       id={id}
     >
       {title}
-    </h1>
+    </h2>
   );
 }
 

@@ -36,14 +36,14 @@ export default function Navbar() {
   return (
     <SectionWrapper className="fixed top-0 left-0 w-full z-10 bg-white dark:bg-black border-b border-stone-200 dark:border-stone-900">
       <div className="flex justify-between items-center p-2">
-        <h1
+        <span
           aria-hidden={!showTitle}
           className={`text-md font-mont font-bold text-stone-900 dark:text-stone-100 transition-opacity duration-300 ${
             showTitle ? "opacity-100" : "opacity-0"
           }`}
         >
           AYUAR
-        </h1>
+        </span>
 
         <div className="flex items-center justify-between gap-1">
           <div
