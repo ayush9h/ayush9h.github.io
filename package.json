@@ -9,6 +9,7 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@anaarsonist/ruido": "^0.2.0",
     "@aws-sdk/client-s3": "^3.990.0",
     "@base-ui/react": "^1.0.0",
     "@gsap/react": "^2.1.2",

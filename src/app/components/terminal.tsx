@@ -24,6 +24,7 @@ import {
   User,
 } from "lucide-react";
 import { useTheme } from "../providers/theme-provider";
+import playSound from "../providers/sound";
 
 const itemClass =
   "flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-mont text-stone-900 dark:text-stone-100 data-[selected=true]:bg-stone-100 dark:data-[selected=true]:bg-stone-800 cursor-pointer";
@@ -75,32 +76,50 @@ export default function CommandMenu() {
     {
       label: "About",
       icon: <User size={16} />,
-      action: () => goTo("about"),
+      action: () => {
+        goTo("about");
+        playSound("tap");
+      },
     },
     {
       label: "Work Experience",
       icon: <BriefcaseBusinessIcon size={16} />,
-      action: () => goTo("experience"),
+      action: () => {
+        goTo("experience");
+        playSound("tap");
+      },
     },
     {
       label: "Accolades & Certifications",
       icon: <Award size={16} />,
-      action: () => goTo("accolades"),
+      action: () => {
+        playSound("tap");
+        goTo("accolades");
+      },
     },
     {
       label: "Stack",
       icon: <Layers size={16} />,
-      action: () => goTo("stack"),
+      action: () => {
+        playSound("tap");
+        goTo("stack");
+      },
     },
     {
       label: "Projects",
       icon: <Folder size={16} />,
-      action: () => goTo("projects"),
+      action: () => {
+        playSound("tap");
+        goTo("projects");
+      },
     },
     {
       label: "Connect",
       icon: <GlobeIcon />,
-      action: () => goTo("connect"),
+      action: () => {
+        playSound("tap");
+        goTo("connect");
+      },
     },
   ];
 

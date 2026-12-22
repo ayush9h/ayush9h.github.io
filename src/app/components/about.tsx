@@ -7,6 +7,7 @@ import {
 } from "../elements/compstruct";
 import { Accordion } from "@base-ui/react";
 import { PlusIcon, CodeIcon } from "@radix-ui/react-icons";
+import playSound from "../providers/sound";
 
 // w/h are the files' real pixel dimensions; cap is the rendered max width,
 // tuned per logo so a wide lockup and a square mark look equally weighted
@@ -119,7 +120,15 @@ export default function About() {
 
         <Accordion.Root className="text-stone-900 dark:text-stone-100 p-4">
           <Accordion.Item>
-            <Accordion.Trigger className="group flex w-full items-center justify-between text-left font-mont pl-[9px] cursor-pointer">
+            <Accordion.Trigger
+              onClick={(event) => {
+                const trigger = event.currentTarget;
+                const isOpen = trigger.getAttribute("aria-expanded") === "true";
+
+                playSound(isOpen ? "close" : "open");
+              }}
+              className="group flex w-full items-center justify-between text-left font-mont pl-[9px] cursor-pointer"
+            >
               <div className="flex items-center gap-3">
                 <div className="flex h-5 w-5 items-center justify-center rounded-md border border-stone-300 dark:border-stone-700 bg-stone-200 dark:bg-black">
                   <CodeIcon className="h-3 w-3 text-stone-600 dark:text-stone-300" />
@@ -251,7 +260,15 @@ export default function About() {
 
         <Accordion.Root className="text-stone-900 dark:text-stone-100 p-4">
           <Accordion.Item>
-            <Accordion.Trigger className="group flex w-full items-center justify-between text-left font-mont pl-[9px] cursor-pointer">
+            <Accordion.Trigger
+              onClick={(event) => {
+                const trigger = event.currentTarget;
+                const isOpen = trigger.getAttribute("aria-expanded") === "true";
+
+                playSound(isOpen ? "close" : "open");
+              }}
+              className="group flex w-full items-center justify-between text-left font-mont pl-[9px] cursor-pointer"
+            >
               <div className="flex items-center gap-3">
                 <div className="flex h-5 w-5 items-center justify-center rounded-md border border-stone-300 dark:border-stone-700 bg-stone-200 dark:bg-black">
                   <CodeIcon className="h-3 w-3 text-stone-600 dark:text-stone-300" />

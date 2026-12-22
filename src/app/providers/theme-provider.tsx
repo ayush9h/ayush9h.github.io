@@ -1,12 +1,7 @@
 "use client";
 
-import {
-  createContext,
-  useContext,
-  useEffect,
-  useRef,
-  useState,
-} from "react";
+import { createContext, useContext, useEffect, useRef, useState } from "react";
+import playSound from "./sound";
 
 type Theme = "light" | "dark" | "system";
 
@@ -18,35 +13,23 @@ type ThemeContextType = {
 
 const ThemeContext = createContext<ThemeContextType | null>(null);
 
-export function ThemeProvider({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export function ThemeProvider({ children }: { children: React.ReactNode }) {
   const [theme, setTheme] = useState<Theme>("system");
   const [mounted, setMounted] = useState(false);
-
-  const audioRef = useRef<HTMLAudioElement | null>(null);
 
   useEffect(() => {
     setMounted(true);
 
-    audioRef.current = new Audio("/click.mp3");
-
-    const storedTheme = (localStorage.getItem("theme") ||
-      "system") as Theme;
+    const storedTheme = (localStorage.getItem("theme") || "system") as Theme;
 
     setTheme(storedTheme);
 
     applyTheme(storedTheme);
 
-    const mediaQuery = window.matchMedia(
-      "(prefers-color-scheme: dark)",
-    );
+    const mediaQuery = window.matchMedia("(prefers-color-scheme: dark)");
 
     const handleSystemTheme = () => {
-      const currentTheme = (localStorage.getItem("theme") ||
-        "system") as Theme;
+      const currentTheme = (localStorage.getItem("theme") || "system") as Theme;
 
       if (currentTheme === "system") {
         applyTheme("system");
@@ -61,13 +44,7 @@ export function ThemeProvider({
   }, []);
 
   const playClickSound = async () => {
-    try {
-      if (!audioRef.current) return;
-
-      audioRef.current.currentTime = 0;
-
-      await audioRef.current.play();
-    } catch {}
+    playSound("toggle");
   };
 
   const applyTheme = (mode: Theme) => {

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { SectionWrapper, Tip } from "../elements/compstruct";
 import { useTheme } from "../providers/theme-provider";
+import playSound from "../providers/sound";
 export default function Navbar() {
   const { theme, changeTheme, mounted } = useTheme();
   const [showTitle, setShowTitle] = useState(false);
@@ -53,6 +54,8 @@ export default function Navbar() {
                 ctrlKey: true,
                 metaKey: true,
               });
+
+              playSound("tap");
 
               document.dispatchEvent(event);
             }}
