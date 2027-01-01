@@ -97,6 +97,34 @@ Work:
 - Selected as Application Engineer Intern at Centific after hackathon evaluation
 
 
+## Experiements
+
+## ReWOO
+Repository:
+- https://github.com/ayush9h/aletheia
+
+Tech Stack:
+
+- FastAPI
+- LangGraph
+
+Description:
+ReWOO: Reasoning Without Observation framework implementation along with Human In the Loop.
+
+
+## ReWOO
+Repository:
+- https://github.com/ayush9h/notif-sys-design
+Tech Stack:
+
+- FastAPI
+- Docker
+- Nginx
+- Locust
+
+Description:
+Design architecture for notification service involving multiple application events.
+
 ## Projects
 
 ## Aletheia
@@ -123,7 +151,7 @@ Repository:
 - https://github.com/ayush9h/finance-mcp
 
 Live Demo:
-- https://financemcp-theta.vercel.app/
+- https://www.ayuar.dev/finance-mcp
 
 Tech Stack:
 - TypeScript

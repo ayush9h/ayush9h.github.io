@@ -49,7 +49,7 @@ const projects: {
       { name: "MCP", icon: "bxl:mcp" },
     ],
     link: "https://github.com/ayush9h/finance-mcp",
-    demo: "https://financemcp-theta.vercel.app/",
+    demo: "https://www.ayuar.dev/finance-mcp",
   },
 ];
 

@@ -12,17 +12,7 @@ import {
   MagnifyingGlassIcon,
 } from "@radix-ui/react-icons";
 
-import {
-  Award,
-  BriefcaseBusinessIcon,
-  FileText,
-  Folder,
-  Layers,
-  Monitor,
-  Moon,
-  Sun,
-  User,
-} from "lucide-react";
+import { Award, BriefcaseBusinessIcon, FileText, Folder, Layers, Monitor, Moon, Sun, User, FlaskConical } from "lucide-react";
 import { useTheme } from "../providers/theme-provider";
 import playSound from "../providers/sound";
 
@@ -103,6 +93,14 @@ export default function CommandMenu() {
       action: () => {
         playSound("tap");
         goTo("stack");
+      },
+    },
+    {
+      label: "Experiments",
+      icon: <FlaskConical size={16} />,
+      action: () => {
+        playSound("tap");
+        goTo("experiments");
       },
     },
     {

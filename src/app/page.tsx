@@ -8,6 +8,7 @@ import Projects from "./components/projects";
 import Stack from "./components/stack";
 import Connect from "./components/connect";
 import CommandMenu from "./components/terminal";
+import Experiments from "./components/experiments";
 
 export default function Home() {
   return (
@@ -20,6 +21,7 @@ export default function Home() {
         <Contributions />
         <About />
         <Stack />
+        <Experiments />
         <Projects />
         <Connect />
       </main>
