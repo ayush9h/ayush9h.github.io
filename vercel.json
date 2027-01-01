@@ -1,6 +1,10 @@
 {
   "rewrites": [
     { "source": "/aletheia", "destination": "https://aletheiagpt.vercel.app/aletheia" },
-    { "source": "/aletheia/:path*", "destination": "https://aletheiagpt.vercel.app/aletheia/:path*" }
+    { "source": "/aletheia/:path*", "destination": "https://aletheiagpt.vercel.app/aletheia/:path*" },
+
+    { "source": "/finance-mcp", "destination": "https://financemcp-theta.vercel.app/" },
+    { "source": "/finance-mcp/:path*", "destination": "https://financemcp-theta.vercel.app/:path*" }
+
   ]
 }
